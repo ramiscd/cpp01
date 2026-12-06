@@ -6,7 +6,7 @@ Zombie::Zombie() : _name("")
 }
 Zombie::~Zombie()
 {
-	std::cout << "Zombine " << this->_name << " destroyed." << std::endl;
+	std::cout << "Zombie " << this->_name << " destroyed." << std::endl;
 }
 
 void Zombie::setName(std::string name)
